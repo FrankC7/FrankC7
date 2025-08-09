@@ -1,4 +1,4 @@
-## Hi there 👋
+## I enjoy problem solving.
 
 <!--
 **FrankC7/FrankC7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
